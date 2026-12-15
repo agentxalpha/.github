@@ -2,40 +2,39 @@
 
 # Agent X Alpha
 
-### Fast, Private, In-Browser Web Utilities for Modern Builders
+### Fast, Private, Browser-First Utilities for Modern Builders
 
-**100+ free developer, security, PDF, image, network, and productivity tools — built to run directly in your browser.**
+**Free developer, security, media, network, document, and productivity tools — built to run directly in your browser.**
 
-[**Explore All Apps →**](https://agentxalpha.com/apps) · [**Read the Blog →**](https://agentxalpha.com/blog) · [**Install Offline App →**](https://agentxalpha.com/install)
+[**Explore Apps →**](https://agentxalpha.com/apps) · [**Read the Blog →**](https://agentxalpha.com/blog) · [**Install App →**](https://agentxalpha.com/install)
 
 </div>
 
 ---
 
-## Why Agent X Alpha?
+## About Us
 
-Most online utilities force you to upload sensitive files, paste API tokens into unknown servers, or sit behind paywalls and sign-up walls. **Agent X Alpha** flips that model:
+**Agent X Alpha** builds fast, privacy-respecting web utilities that work without sign-ups, subscriptions, or unnecessary server uploads.
 
-- **Privacy by Default:** Tools execute locally inside your browser memory using modern Web APIs and WebAssembly—zero file uploads, zero tracking, and zero data retention.
-- **Instant & Unrestricted:** No accounts, no subscriptions, and no daily usage caps.
-- **Edge-Assisted Network & TLS Diagnostics:** Security and DNS tools run through public DNS-over-HTTPS and ephemeral Cloudflare Edge probes with zero storage.
-- **Installable & Offline-Ready:** Installable as a lightweight Progressive Web App (PWA) for desktop and mobile with Dark and Light theme support.
-
----
-
-## Utility Suite
-
-- **Dev Tools (35+):** JSON, YAML & SQL formatters, Cron generator, Curl-to-Code, WebSocket/SSE tester, AI Crawler robots.txt tester, and more.
-- **Security & Privacy (16+):** Post-Quantum Cryptography (PQC) & TLS Readiness Checker, PII & Secret Log Redactor, JWT Decoder, TOTP Authenticator Simulator, SSH Key Generator, and SSL/TLS Inspector.
-- **Productivity (17+):** Daily Standup Generator, Decision Matrix, Time-Blocking Planner, World Clock, and Zen Teleprompter.
-- **Image & Media (13+):** AI Background Remover, Image Compressor & Upscaler, Color Palette Extractor, SVG Optimizer, and Audio Trimmer.
-- **Network (10+):** DNS Lookup, DNS Propagation Checker, IP Lookup, Connectivity Checker, and CORS Troubleshooter.
-- **PDF & Docs (7+):** PDF Merger & Reorder, PDF Splitter, PDF Compressor, PDF Decrypt, and Markdown Resume Builder.
-- **Text (5+):** Text Diff Checker, Word Counter, Slug Generator, and Unicode Sanitizer.
+- **Privacy by Default:** Client-side tools run locally in your browser memory—no file uploads, no tracking, and no data retention.
+- **Open & Unrestricted:** Instant access with no accounts, paywalls, or usage caps.
+- **Modern Web Standards:** Built for speed, accessibility, Dark & Light themes, and offline-ready Progressive Web App (PWA) support.
+- **Zero-Storage Diagnostics:** Network and security utilities perform real-time checks with zero logging.
 
 ---
 
-## Connect with Agent X Alpha
+## What We Build
+
+- **Developer Tools:** Formatters, validators, encoders, regex & cron builders, and API testing utilities.
+- **Security & Privacy:** Cryptography checkers, token & certificate inspectors, log redactors, and password/key generators.
+- **Network Diagnostics:** DNS, IP, header, CORS, and connectivity inspection tools.
+- **Image & Media:** Compression, optimization, background removal, palette extraction, and audio utilities.
+- **PDF & Documents:** Merge, split, compress, decrypt, and document conversion tools.
+- **Productivity & Text:** Planners, time-zone utilities, diff checkers, and writing helpers.
+
+---
+
+## Connect
 
 - **Website:** [agentxalpha.com](https://agentxalpha.com)
 - **GitHub:** [github.com/agentxalpha](https://github.com/agentxalpha)
